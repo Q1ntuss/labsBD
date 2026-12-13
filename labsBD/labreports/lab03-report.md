@@ -78,7 +78,7 @@ CREATE TABLE loans (
 
 **Результат створення структури:**
 
-![Створення таблиць](screenshots/01-create-tables.png)
+![Створення таблиць](../screenshots/01-create-tables.png)
 
 #### Крок 2. Додавання тестових даних
 
@@ -131,7 +131,7 @@ INSERT INTO books (title, author_id, isbn, copies_total, copies_available)
 
 **Результат вставки:**
 
-![Додавання даних](screenshots/02-insert-data.png)
+![Додавання даних](../screenshots/02-insert-data.png)
 
 #### Крок 3. Безпечне оновлення записів
 
@@ -197,7 +197,7 @@ WHERE publish_year < 1900
 RETURNING book_id, title, copies_total, copies_available;
 ```
 
-![Безпечне оновлення](screenshots/03-safe-update.png)
+![Безпечне оновлення](../screenshots/03-safe-update.png)
 
 #### Крок 4. Здійснити видалення записів з урахуванням зовнішніх ключів.
 
@@ -313,7 +313,7 @@ SELECT * FROM loans;
 
 Механізм ROLLBACK дозволив повернути базу даних до стану до початку транзакції.
 
-![Демонстрація ROLLBACK](screenshots/04-rollback-demo.png)
+![Демонстрація ROLLBACK](../screenshots/04-rollback-demo.png)
 
 ## Висновки
 
